@@ -17,7 +17,7 @@
 ``javascript
 const pradesh = {
   name: "Pradesh Kumar",
-  location: "Paisley, Scotland, United Kingdom",
+  location: "Glasgow, Scotland, United Kingdom",
   degree: "Masters in Information Technology with Web Development",
   stack: [
     "JavaScript",
