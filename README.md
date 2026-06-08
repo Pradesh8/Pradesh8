@@ -14,9 +14,12 @@
 
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
+<img align="right" width="380" src="[raw.githubusercontent.com](https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif)"/>
+
+```javascript
 const pradesh = {
   name: "Pradesh Kumar",
-  location: "Paisley, Scotland, United Kingdom",
+  location: "Glasgow, Scotland, United Kingdom",
   degree: "Masters in Information Technology with Web Development",
   stack: [
     "JavaScript",
@@ -39,9 +42,11 @@ const pradesh = {
   funFact: "I enjoy turning real-world workflows into practical CRUD-based web applications.",
   motto: () => "Build clean interfaces, connect solid backend logic, and keep improving every release."
 };
+```
 
 
 <br clear="right"/>
+
 
 Tech Stack
 Languages
