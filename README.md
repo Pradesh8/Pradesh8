@@ -18,15 +18,26 @@
 Graduate web developer with a focus on clean interfaces, reliable backend logic, and practical database-driven applications. Based in Glasgow, Scotland, and completing an MSc in Information Technology with Web Development.
 
 ```javascript
-const pradesh = {
+const developer = {
   role: "Graduate Web Developer",
   location: "Glasgow, Scotland",
   degree: "MSc Information Technology with Web Development",
   stack: ["JavaScript", "PHP", "SQL", "React", "Next.js", "Node.js"],
   databases: ["MySQL", "MariaDB", "PostgreSQL"],
   interests: ["Full-stack development", "REST APIs", "database design"],
-  motto: "Build clean interfaces, connect solid backend logic, keep improving.",
+  availableFor: "Graduate and Full-Stack Developer roles",
+
+  introduce() {
+    return `Hi, I'm Pradesh — a ${this.role} based in ${this.location}.`;
+  },
+
+  build() {
+    return ["clean interfaces", "solid backend logic", "practical database solutions"];
+  },
 };
+
+console.log(developer.introduce());
+console.log(`Currently building: ${developer.build().join(" + ")}`);
 ```
 
 ## Tech Stack
